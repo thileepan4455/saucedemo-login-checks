@@ -1,0 +1,17 @@
+{
+  "name": "shramii-login-checks",
+  "description": "Three independent, browser-level login checks for the SauceDemo practice shop.",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Thileepan K S",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  }
+}
